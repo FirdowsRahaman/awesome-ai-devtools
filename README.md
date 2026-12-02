@@ -142,6 +142,7 @@ A universal, curated directory of standout GitHub repositories, developer utilit
 | [Lucide](https://github.com/lucide-icons/lucide) | Consistent, community-run open-source icon set (Feather evolution) | Icon Library |
 | [Excalidraw](https://github.com/excalidraw/excalidraw) | Virtual collaborative whiteboard for sketching hand-drawn diagrams | Whiteboard / Canvas |
 | [Penpot](https://github.com/penpot/penpot) | Open-source, web-based design and prototyping platform for teams | UI / UX Design |
+| [Kite](https://kite.new) | Design canvas where AI agents (Claude, Cursor, Codex) draw editable layers via a hosted MCP server alongside your team | UI / UX Design / MCP |
 | [Open Higgsfield AI](https://github.com/wide-trace/open-higgsfield) | Open-source browser studio alternative to generate images and videos across multi-model APIs | Generative Studio |
 | [Kokon](https://github.com/gabrielelozupone/kokon) | Local, privacy-first AI photo editor and MCP server to edit images via natural language on consumer GPUs | Photo Editor / Local AI |
 | [Tabler Icons](https://github.com/tabler/tabler-icons) | 5,000+ pixel-perfect vector icons for web and mobile development | Icon Set |
