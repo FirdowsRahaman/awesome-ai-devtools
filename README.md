@@ -61,6 +61,7 @@ A universal, curated directory of standout GitHub repositories, developer utilit
 | [Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar) | Code-directed AI filmmaking framework and agent skill for generating cinematic videos via Canvas, WebGL, and code | Agent Filmmaking |
 | [Brag](https://github.com/latent-spaces/brag) | Agent skill that reads codebases to automatically generate product launch videos via HyperFrames | Video Generation |
 | [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | Local video editing agent skill and MCP server exposing 42 FFmpeg tools with zero cloud dependencies | Video Editing / MCP |
+| [Kunavo MCP](https://github.com/cooldk/kunavo-mcp) | MIT MCP server for model discovery, chat and media generation, task polling and per-key usage over stdio or Streamable HTTP; generation needs a Kunavo key and prepaid balance. | MCP / Model Gateway |
 | [Ollama](https://github.com/ollama/ollama) | Run Llama 3, Mistral, and other large language models locally | Local AI Runtime |
 | [vLLM](https://github.com/vllm-project/vllm) | High-throughput, memory-efficient LLM serving and inference engine | Inference Engine |
 | [WanGP](https://github.com/deepbeepmeep/WanGP) | VRAM-optimized generative platform to run video & image models (Wan 2.1, Hunyuan, Flux) on consumer GPUs | Video Generation |
