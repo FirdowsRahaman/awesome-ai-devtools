@@ -104,6 +104,7 @@ A universal, curated directory of standout GitHub repositories, developer utilit
 | [HTTPie](https://github.com/httpie/cli) | User-friendly command-line HTTP client with JSON support and colorization | API Client |
 | [yt-dlp](https://github.com/yt-dlp/yt-dlp) | Feature-rich command-line audio and video downloader supporting thousands of sites | Media Downloader / CLI |
 | [Temporal](https://github.com/temporalio/temporal) | Durable execution platform for building fault-tolerant distributed workflows and microservices | Workflow Orchestration |
+| [ProPR](https://github.com/integry/propr) | Runs GitHub issues in parallel with coding agents isolated in Docker containers and Git worktrees, then opens pull requests for review. | Coding Agent Orchestration |
 | [HydraDB](https://github.com/hydra-db/hydradb) | Object-store-native distributed graph database in Rust for GraphRAG and AI agent memory | Graph Database / AI Infra |
 | [agent-qa](https://github.com/vostride/agent-qa) | Natural-language web and mobile QA agent with persistent memory and screenshot regression testing | QA Automation |
 | [Remotion](https://github.com/remotion-dev/remotion) | Create production-grade, programmatic videos using React, TypeScript, and web standards | Video Framework / React |
