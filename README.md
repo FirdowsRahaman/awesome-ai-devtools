@@ -226,6 +226,7 @@ A universal, curated directory of standout GitHub repositories, developer utilit
 | [Awesome Open Startup](https://github.com/gabrielperales/awesome-open-startup) | List of companies that share their metrics, revenue, and code publicly | Open Business |
 | [Founder Skill](https://github.com/Jakeschincariol/founder-skill) | Suite of AI agent skills with a simulated board of directors and consumer panels to stress-test startup ideas | Startup & Strategy |
 | [OpenSEO](https://github.com/every-app/open-seo) | Open-source, self-hosted alternative to Ahrefs and Semrush for SEO audits, rank tracking, and competitor analysis | SEO & Analytics |
+| [SpokesX Video Planning Tools](https://www.spokesx.com/tools) | 13 free, zero-login browser calculators for video bitrate/LCP, LUFS loudness, caption pacing, ROAS, and EU AI Act disclosure | Video Marketing / Web Tools |
 | [Free GST Billing Software](https://github.com/IamRamgarhia/Free-GST-Billing-Software) | 100% offline, open-source GST invoicing and billing software for India with quotation generation and GSTR reports | Invoicing & Accounting |
 | [Invoice Builder](https://github.com/piratuks/invoice-builder) | Cross-platform desktop app for freelancers and small businesses to create, manage, and export local PDF invoices | Invoicing / Desktop App |
 
