@@ -6,7 +6,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-[![Curated Resources](https://img.shields.io/badge/Curated%20Resources-125+-8A2BE2.svg)](#table-of-contents)
+[![Curated Resources](https://img.shields.io/badge/Curated%20Resources-150+-8A2BE2.svg)](#table-of-contents)
 [![GitHub Stars](https://img.shields.io/github/stars/FirdowsRahaman/awesome-ai-devtools?style=flat&color=yellow)](https://github.com/FirdowsRahaman/awesome-ai-devtools)
 [![GitHub Forks](https://img.shields.io/github/forks/FirdowsRahaman/awesome-ai-devtools?style=flat&color=blue)](https://github.com/FirdowsRahaman/awesome-ai-devtools/network/members)
 [![Link Checker](https://github.com/FirdowsRahaman/awesome-ai-devtools/actions/workflows/link-checker.yml/badge.svg)](https://github.com/FirdowsRahaman/awesome-ai-devtools/actions/workflows/link-checker.yml)
@@ -51,6 +51,7 @@ A universal, curated directory of standout GitHub repositories, developer utilit
 | [PaperOrchestra](https://github.com/google-research/paper-orchestra) | Multi-agent framework by Google Cloud AI Research for automated paper writing and literature synthesis | Multi-Agent / Research |
 | [AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | Open-source platform to build and run autonomous AI agents | Autonomous Agent |
 | [Hindsight](https://github.com/vectorize-io/hindsight) | Long-term memory system with temporal reasoning and cross-session persistence for AI agents | Agent Memory |
+| [Semantica](https://github.com/semantica-agi/semantica) | Graph-native semantic layer and context engine for GraphRAG, decision provenance, and AI agent MCP integrations | Context Graph / GraphRAG |
 | [Agent-Reach](https://github.com/Panniantong/Agent-Reach) | Open-source CLI granting AI agents search and read access across 13+ web platforms with zero API fees | Agent Web Access |
 | [Browser Use](https://github.com/browser-use/browser-use) | Open-source framework enabling autonomous AI agents to perceive, interact with, and navigate web browsers | Browser Automation |
 | [Agent Desktop](https://github.com/vercel-labs/agent-desktop) | Rust computer-use CLI by Vercel Labs for agents to navigate OS desktop apps via the accessibility tree | Desktop Computer Use |
@@ -63,19 +64,26 @@ A universal, curated directory of standout GitHub repositories, developer utilit
 | [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | Local video editing agent skill and MCP server exposing 42 FFmpeg tools with zero cloud dependencies | Video Editing / MCP |
 | [Ollama](https://github.com/ollama/ollama) | Run Llama 3, Mistral, and other large language models locally | Local AI Runtime |
 | [vLLM](https://github.com/vllm-project/vllm) | High-throughput, memory-efficient LLM serving and inference engine | Inference Engine |
+| [Magnitude](https://github.com/magnitudedev/magnitude) | Local inference engine spreading open-source models across GPU, RAM, and SSD for Apple Silicon, NVIDIA, AMD, Intel, or CPU | Local AI Runtime |
+| [Wan2.2](https://github.com/Wan-Video/Wan2.2) | Open-source Mixture-of-Experts video generation models (T2V, I2V, TI2V-5B, S2V) by the Wan Team | Video Generation |
 | [WanGP](https://github.com/deepbeepmeep/WanGP) | VRAM-optimized generative platform to run video & image models (Wan 2.1, Hunyuan, Flux) on consumer GPUs | Video Generation |
 | [ComfyUI](https://github.com/Comfy-Org/ComfyUI) | Powerful, modular graph/nodes interface for Stable Diffusion & generative AI | Generative UI |
 | [ComfyUI-Photoshoot](https://github.com/ralksta/ComfyUI-Photoshoot) | ComfyUI node suite to generate consistent character photoshoots across variations in framing, pose, and style | Generative AI / Image |
 | [Transformers](https://github.com/huggingface/transformers) | State-of-the-art machine learning architectures for PyTorch, TF, and JAX | ML Library |
+| [OBLITERATUS](https://github.com/elder-plinius/OBLITERATUS) | Mechanistic interpretability and activation engineering toolkit for analyzing and abliterating refusal directions in open-weight LLMs | LLM Interpretability |
 | [Unlimited-OCR](https://github.com/baidu/Unlimited-OCR) | Long-horizon multi-page document OCR model with constant KV cache attention | Vision / OCR Model |
+| [OCRia-nano](https://huggingface.co/llamaindex/OCRia-nano) | Lightweight CPU-first open-weights OCR and layout-aware document parsing pipelines by LlamaIndex (used inside LiteParse) | Vision / OCR Model |
 | [rembg](https://github.com/danielgatis/rembg) | Open-source Python tool, CLI, and HTTP server to remove image backgrounds using deep learning models | Image Segmentation / AI |
 | [Dify](https://github.com/langgenius/dify) | Open-source LLM application development platform combining BaaS & LLMOps | Platform / Low-code |
 | [Langflow](https://github.com/langflow-ai/langflow) | Visual, open-source framework to prototype, build, and orchestrate multi-agent and RAG applications | Visual AI / Multi-Agent |
 | [LocalAI](https://github.com/mudler/LocalAI) | Self-hosted, community-driven OpenAI-compatible alternative API | AI Server |
 | [FreeLLMAPI](https://github.com/tashfeenahmed/freellmapi) | Unified OpenAI-compatible `/v1` proxy aggregating dozens of free LLM providers with automatic failover | AI Proxy / API |
 | [VoiceStudio](https://github.com/debpalash/VoiceStudio) | Self-hosted, offline AI voice studio for voice cloning, dubbing, and transcription (ElevenLabs alternative) | Voice / Audio AI |
+| [VoxCPM2](https://github.com/OpenBMB/VoxCPM) | Tokenizer-free 2B multilingual TTS model by OpenBMB for 48kHz speech generation, voice design, and zero-shot voice cloning | Voice / TTS Model |
 | [AI Video Factory](https://github.com/ersinkoc/AI-Video-Factory) | AI video production studio turning single topics into finished multilingual videos using multi-agent Claude pipelines | Video Generation / Multi-Agent |
 | [Understand Anything](https://github.com/Egonex-AI/Understand-Anything) | AI-powered codebase visualizer converting any repository into an interactive, explorable knowledge graph | Agent Tool / Codebase Visualizer |
+| [MiniMax Code](https://github.com/MiniMax-AI/minimax-code) | AI coding agent and developer workspace by MiniMax designed for cost- and attention-constrained workflows | AI Coding Agent |
+| [MiniMax CLI](https://github.com/MiniMax-AI/cli) | Official MiniMax CLI (`mmx`) and agent skill for generating text, images, video, speech, and music | Multimodal CLI / Skill |
 
 [<img src="assets/icons/arrow-up.svg" width="14" height="14" align="absmiddle" /> Back to Top](#table-of-contents)
 
@@ -142,6 +150,7 @@ A universal, curated directory of standout GitHub repositories, developer utilit
 | [Lucide](https://github.com/lucide-icons/lucide) | Consistent, community-run open-source icon set (Feather evolution) | Icon Library |
 | [Excalidraw](https://github.com/excalidraw/excalidraw) | Virtual collaborative whiteboard for sketching hand-drawn diagrams | Whiteboard / Canvas |
 | [Penpot](https://github.com/penpot/penpot) | Open-source, web-based design and prototyping platform for teams | UI / UX Design |
+| [Penpot AI Kit](https://github.com/penpot/penpot-ai-kit) | Official AI skills and MCP workflows for design tokens, component variants, and code-to-design in Penpot | Design MCP / Skills |
 | [Open Higgsfield AI](https://github.com/wide-trace/open-higgsfield) | Open-source browser studio alternative to generate images and videos across multi-model APIs | Generative Studio |
 | [Kokon](https://github.com/gabrielelozupone/kokon) | Local, privacy-first AI photo editor and MCP server to edit images via natural language on consumer GPUs | Photo Editor / Local AI |
 | [Tabler Icons](https://github.com/tabler/tabler-icons) | 5,000+ pixel-perfect vector icons for web and mobile development | Icon Set |
@@ -155,6 +164,7 @@ A universal, curated directory of standout GitHub repositories, developer utilit
 | [Motion](https://github.com/motiondivision/motion) | Modern, production-ready animation library for React and JavaScript (formerly Framer Motion) | Animation Library |
 | [Motion Skills](https://github.com/iart-ai/motion-skills) | Modular pack of 56 agent skills for generating code-driven motion graphics, typography, and WebGL videos | Motion Graphics Skill |
 | [Three.js Skills](https://github.com/CloudAI-X/threejs-skills) | Version-verified skill pack teaching AI coding agents modern Three.js, React Three Fiber, and WebGPU/TSL | 3D / WebGL Skill |
+| [Sculta](https://github.com/wrong-nebula/sculta) | Pure-Rust 1.2 MB headless 3D B-rep modeling engine for AI agents with CLI, WASM, and MCP server | 3D / CAD Engine |
 
 [<img src="assets/icons/arrow-up.svg" width="14" height="14" align="absmiddle" /> Back to Top](#table-of-contents)
 
