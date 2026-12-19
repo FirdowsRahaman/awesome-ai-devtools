@@ -252,6 +252,7 @@ A universal, curated directory of standout GitHub repositories, developer utilit
 | [Free Programming Books](https://github.com/EbookFoundation/free-programming-books) | Freely available programming books, courses, and cheat sheets in multiple languages | Free Education |
 | [Awesome Datasets](https://github.com/awesomedata/awesome-public-datasets) | High-quality public datasets for data science, analytics, and machine learning | Open Data |
 | [Computer Science Curriculum](https://github.com/ossu/computer-science) | Complete self-taught education in Computer Science using free online materials | CS Curriculum |
+| [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) | 15-language evidence-based health directory, 41 browser-private clinical calculators, 5 SKILL.md skills, and zero-auth Remote MCP | Healthcare / MCP / API |
 
 [<img src="assets/icons/arrow-up.svg" width="14" height="14" align="absmiddle" /> Back to Top](#table-of-contents)
 
