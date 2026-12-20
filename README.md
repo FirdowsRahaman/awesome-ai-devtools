@@ -115,6 +115,7 @@ A universal, curated directory of standout GitHub repositories, developer utilit
 | [HydraDB](https://github.com/hydra-db/hydradb) | Object-store-native distributed graph database in Rust for GraphRAG and AI agent memory | Graph Database / AI Infra |
 | [agent-qa](https://github.com/vostride/agent-qa) | Natural-language web and mobile QA agent with persistent memory and screenshot regression testing | QA Automation |
 | [Remotion](https://github.com/remotion-dev/remotion) | Create production-grade, programmatic videos using React, TypeScript, and web standards | Video Framework / React |
+| [ai-panel](https://github.com/ai-dashboad/ai-panel) | MIT-licensed self-hosted AI API gateway and token relay in Go (Kratos) and React, with OpenAI and Anthropic compatibility, key-pool failover, rate limits, and prepaid usage billing | AI Gateway |
 
 [<img src="assets/icons/arrow-up.svg" width="14" height="14" align="absmiddle" /> Back to Top](#table-of-contents)
 
