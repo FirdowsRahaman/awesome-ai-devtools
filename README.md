@@ -48,6 +48,7 @@ A universal, curated directory of standout GitHub repositories, developer utilit
 | [Awesome LLM Apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | 100+ production-ready AI agents, Agent Skills, MCP servers, and RAG systems with code | Agent Cookbooks |
 | [LangChain](https://github.com/langchain-ai/langchain) | Framework for developing applications powered by language models | Framework |
 | [CrewAI](https://github.com/crewAIInc/crewAI) | Orchestration platform for role-playing, autonomous multi-agent teams | Multi-Agent |
+| [Orkas](https://github.com/Orkas-AI/Orkas) | Local-first desktop workspace where a lead agent coordinates specialists across research, document work, and software projects | Multi-Agent Workspace |
 | [PaperOrchestra](https://github.com/google-research/paper-orchestra) | Multi-agent framework by Google Cloud AI Research for automated paper writing and literature synthesis | Multi-Agent / Research |
 | [AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | Open-source platform to build and run autonomous AI agents | Autonomous Agent |
 | [Hindsight](https://github.com/vectorize-io/hindsight) | Long-term memory system with temporal reasoning and cross-session persistence for AI agents | Agent Memory |
