@@ -152,6 +152,7 @@ A universal, curated directory of standout GitHub repositories, developer utilit
 | [Penpot](https://github.com/penpot/penpot) | Open-source, web-based design and prototyping platform for teams | UI / UX Design |
 | [Penpot AI Kit](https://github.com/penpot/penpot-ai-kit) | Official AI skills and MCP workflows for design tokens, component variants, and code-to-design in Penpot | Design MCP / Skills |
 | [Open Higgsfield AI](https://github.com/wide-trace/open-higgsfield) | Open-source browser studio alternative to generate images and videos across multi-model APIs | Generative Studio |
+| [Open Generative AI](https://github.com/Anil-matcha/Open-Generative-AI) | Self-hosted, MIT-licensed AI image, video, cinema, and lip-sync studio supporting 1000+ models (Flux, Kling, Sora, Veo) | Generative Studio |
 | [Kokon](https://github.com/gabrielelozupone/kokon) | Local, privacy-first AI photo editor and MCP server to edit images via natural language on consumer GPUs | Photo Editor / Local AI |
 | [Tabler Icons](https://github.com/tabler/tabler-icons) | 5,000+ pixel-perfect vector icons for web and mobile development | Icon Set |
 | [Aceternity UI](https://ui.aceternity.com) | Modern, animated components built with Tailwind CSS and Framer Motion | UI Components |
