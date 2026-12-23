@@ -99,6 +99,7 @@ A universal, curated directory of standout GitHub repositories, developer utilit
 | [Peel](https://github.com/TuguiDragos/Peel) | Modern open-source macOS app uninstaller and residue/cache cleaner with CLI support | macOS Utility |
 | [uv](https://github.com/astral-sh/uv) | Extremely fast Python package manager and resolver written in Rust | Package Manager |
 | [bat](https://github.com/sharkdp/bat) | A modern `cat` clone with syntax highlighting and Git integration | CLI Utility |
+| [NeoMundi Evidence Verify](https://github.com/neomundi-io/neomundi-evidence-gateway) | Check AI measurement archives offline from the command line and use the exit code in CI | CLI Utility |
 | [Neovim](https://github.com/neovim/neovim) | Highly-extensible, Lua-powered Vim fork focused on modern workflows | Code Editor |
 | [fzf](https://github.com/junegunn/fzf) | Lightning-fast, interactive command-line fuzzy finder | CLI Utility |
 | [Scrapy](https://github.com/scrapy/scrapy) | Fast, high-level web crawling and screen scraping framework for Python | Web Scraping |
