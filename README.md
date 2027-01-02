@@ -212,6 +212,7 @@ A universal, curated directory of standout GitHub repositories, developer utilit
 | [Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) | Powerful, locally-hosted web application for performing all creation, merging, splitting, and conversion operations on PDFs | PDF Suite / Self-Hosted |
 | [Torrent Player](https://github.com/karmugilen/torrent-player) | Native, battery-friendly Android torrent client with sequential media streaming and Material 3 design | Android / Media |
 | [Ghost Downloader 3](https://github.com/XiaoYouChR/Ghost-Downloader-3) | Cross-platform download manager supporting HTTP, BitTorrent, M3U8/DASH streams, and browser media sniffing | Download Manager |
+| [Proxy Workbench](https://github.com/DavidVoitenko/proxy-workbench) | Combines a free open-source VPN with free proxy tools that check connectivity from your own device. | Network Utility |
 | [Cal.com](https://cal.com) | Open scheduling infrastructure for individuals and enterprises | Scheduling |
 | [Cal.diy](https://github.com/calcom/cal.diy) | 100% open-source, community-driven scheduling platform without commercial code (Cal.com fork) | Scheduling |
 | [OpenProject](https://github.com/opf/openproject) | Open-source project management platform supporting agile, Kanban, and Gantt charts (Jira alternative) | Project Management |
